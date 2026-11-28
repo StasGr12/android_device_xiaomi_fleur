@@ -12,8 +12,8 @@ WITH_GAPPS := true
 TARGET_TAP_HINT_ENABLED := true
 MTK_POWER_HINTS := true
 
-# Viper4FX
-$(call inherit-product, packages/apps/ViPER4AndroidFX/viper4fx.mk)
+# Viper4FX (pre-37914f7 state; ViPER4AndroidFX/viper4fx.mk repo not published)
+PRODUCT_PACKAGES +=     ViPER4AndroidFX     libv4a_fx_32     libv4a_fx_64
 
 # Quick Share
 PRODUCT_COPY_FILES += \
